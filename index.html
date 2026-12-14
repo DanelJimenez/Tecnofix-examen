@@ -3,11 +3,12 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tecnofix | inicio</title>
+    <title>Tecnofix  inicio</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    
+
+    <!-- encabezado -->
     <header class="encabezado">
         <div class="contenedor marca">
         <div>
@@ -17,20 +18,23 @@
         <p class="ubicacion">Servicio tecnico Popayan</p>
         </div>
     </header>
-  
 
+
+    <!-- menu -->
     <nav class="navbar" aria-label="navegacion principal">
         <ul class="contenedor">
-            <li><a href="index.html">Inicio</a></li>
+            <li><a class="activo" href="index.html">Inicio</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="productos.html">Productos</a></li>
             <li><a href="nosotros.html">Nosotros</a></li>
             <li><a href="contacto.html">Contacto</a></li>
         </ul>
     </nav>
-   
+
+    <!-- contenido -->
     <main class="contenedor">
 
+        <!-- banner -->
         <section class="banner">
             <div>
                 <p class="etiqueta">Servicio Tecnofix</p>
@@ -38,47 +42,65 @@
                 <p>Reparacion de computadores, portátiles y celulares</p>
                 <a class="boton" href="contacto.html">Agendar revision</a>
             </div>
-         
+        </section>
+
+            <!-- servicios -->
             <section class="bloque">
             <h2>Servicios destacados</h2>
             <p class="subtitulo">Soluciones para tus equipos </p>
+
+            <!-- tarjetas -->
             <div class="distancia">
             <article class="tarjeta">
-             
+
             <h3>Computadores</h3>
             <p>Diagnostico limpieza y mantenimiento preventivo.</p>
             </article>
             <article class="tarjeta">
-               
+
             <h3>Portatiles</h3>
             <p>Revision de componentes y optimizacion del rendimiento</p>
             </article>
             <article class="tarjeta">
-              
+
             <h3>Celulares</h3>
             <p>Diagnostico de fallas y reparacion de pantallas</p>
             </article>
             </div>
+
+            <!-- boton -->
             <a class="boton boton-secundario" href="servicios.html">Ver todos los servicios</a>
             </section>
 
 
+            <!-- video -->
+            <section class="bloque multimedia">
+            <div>
+            <h2>Conoce Tecnofix</h2>
+            <p>Conoce nuestros servicios de reparacion y mantenimiento.</p>
+            </div>
 
-
-              
-            
-       
-
-
+            <figure>
+            <iframe
+                src="https://www.youtube.com/embed/xzW_tKUbc90"
+                title="Video promocional Tecnofix"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+            <figcaption>Video promocional Tecnofix</figcaption>
+            </figure>
+            </section>
 
 
     </main>
 
+    <!-- footer -->
     <footer class="pie">
     <div class="contenedor pie-contenido">
     <p>2026 Tecnofix tu marca de confianza</p>
     <p>Popayan Cauca  <a href="contacto.html">Contacto</a></p>
     </div>
+    
     </footer>
 </body>
 </html>

@@ -3,39 +3,42 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tecnofix | servicios</title>
+    <title>Tecnofix  contacto</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
+        <!-- encabezado -->
         <header class="encabezado">
         <div class="contenedor marca">
         <div>
-        <a href="index.html"></a>
         <p class="nombre">Tecnofix</p>
         <p class="eslogan">Soluciones para todo no te quedes quieto por el daño</p>
         </div>
         <p class="ubicacion">Servicio tecnico Popayan</p>
         </div>
     </header>
-   
+
+    <!-- menu -->
     <nav class="navbar" aria-label="navegacion principal">
         <ul class="contenedor">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="servicios.html">Servicios</a></li>
             <li><a href="productos.html">Productos</a></li>
             <li><a href="nosotros.html">Nosotros</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+            <li><a class="activo" href="contacto.html">Contacto</a></li>
         </ul>
     </nav>
-   
+
+    <!-- contenido -->
     <main class="contenedor">
-       <main class="contenedor">
-       
+
         <section class="bloque">
         <h1>Contacto</h1>
         <p class="subtitulo">Solicita lo que necesitas</p>
         <div class="contacto-grid">
+
+        <!-- datos -->
         <aside class="panel">
         <h2>Datos de Tecnofix</h2>
         <address>
@@ -47,23 +50,32 @@
 
        <p class="nota">Formulario</p>
         </aside>
+
+        <!-- formulario -->
         <article class="panel">
         <h2>Solicitud de servicio</h2>
         <p class="nota">Formulario</p>
         <form action="contacto.html">
+
+        <!-- nombre -->
         <div class="campo">
         <label for="nombre">Nombre completo</label>
         <input id="nombre" type="text" required minlength="3" placeholder="Escribe tu nombre">
         </div>
+
+        <!-- correo -->
         <div class="campo">
         <label for="correo">Correo electronico</label>
         <input id="correo" type="email" required placeholder="nombre@gmail.com">
         </div>
+
+        <!-- celular -->
         <div class="campo">
         <label for="celular">Celular</label>
         <input id="celular" type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="10 digitos" title="ingresa 10 digitos">
         </div>
 
+        <!-- servicios -->
         <div class="campo">
         <label for="servicio">Servicio</label>
         <select id="servicio" required>
@@ -76,13 +88,33 @@
         <option value="otro">Otro</option>
         </select>
 
+        </div>
+
+        <!-- descripcion -->
+        <div class="campo">
+        <label for="descripcion">Descripcion</label>
+        <textarea id="descripcion" rows="5" required minlength="10" placeholder="Describe lo que necesitas"></textarea>
+        </div>
+
+        <!-- botones -->
+        <div class="acciones">
+        <button class="boton" type="submit">Enviar</button>
+        <button class="boton boton-secundario" type="reset">Limpiar</button>
+        </div>
+        </form>
+        </article>
+        </div>
+        </section>
+
     </main>
 
+    <!-- footer -->
     <footer class="pie">
     <div class="contenedor pie-contenido">
     <p>2026 Tecnofix tu marca de confianza</p>
     <p>Popayan Cauca  <a href="contacto.html">Contacto</a></p>
     </div>
+    
     </footer>
 
 </body>
